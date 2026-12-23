@@ -4785,24 +4785,6 @@ $ npm install hexo-renderer-pug hexo-renderer-stylus --save
       </tags>
   </entry>
   <entry>
-    <title>英文自我介绍</title>
-    <url>/2026/06/06/%E8%8B%B1%E6%96%87%E8%87%AA%E6%88%91%E4%BB%8B%E7%BB%8D/</url>
-    <content><![CDATA[Hello my name is 王镇濠，I am fourth-year student from HUST, and my
-major is computer science.
-I’ve interned at 中国联通 as a frontend engineer for a month, during
-the time I learned Vue3 which is a frontend framework and I’ve learned
-component library like element-ui
-I’ve developed serval personal project, most of them are web system
-and I programed the frontend，backend and do the deployment by myself,
-using techniques like Next.js/Vue3, and Django
-I believe my experience is quite compatible with the job that I am
-applying for, so I hope we will have a nice conversation today
-]]></content>
-      <tags>
-        <tag>面试</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>笔记</title>
     <url>/2026/05/30/%E7%AC%94%E8%AE%B0/</url>
     <content><![CDATA[Excel
